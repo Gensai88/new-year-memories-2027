@@ -1,0 +1,27 @@
+{
+  "name": "a-year-to-remember-2026",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A Year to Remember — 2026: An interactive Christmas & New Year 2027 digital memory scrapbook.",
+  "scripts": {
+    "generate:manifest": "node scripts/generate-photo-manifest.mjs",
+    "predev": "node scripts/generate-photo-manifest.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/generate-photo-manifest.mjs",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "framer-motion": "^12.6.3",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.1.4",
+    "vite": "^6.3.5"
+  }
+}
