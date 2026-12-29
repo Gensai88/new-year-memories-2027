@@ -1,93 +1,148 @@
 # A Year to Remember — 2026 ✨🎄🎆
 
-An interactive, nostalgic **Christmas & New Year 2027 digital scrapbook** built with React, Vite, Tailwind CSS, Framer Motion, Lucide Icons, and custom HTML5 Canvas snowfall and fireworks animations.
+[![Live Website](https://img.shields.io/badge/Live%20Website-GitHub%20Pages-FFD700?style=for-the-badge&logo=githubpages&logoColor=080E21)](https://gensai88.github.io/new-year-memories-2027/)
+[![Deploy Status](https://github.com/Gensai88/new-year-memories-2027/actions/workflows/deploy.yml/badge.svg)](https://github.com/Gensai88/new-year-memories-2027/actions/workflows/deploy.yml)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=080E21)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-4-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
-Designed to feel like unwrapping a warm holiday gift filled with an entire year's worth of memories—ready to share with family, friends, and loved ones on New Year's Eve.
+> **An interactive New Year 2027 photo collection website celebrating memories from 2026 with Christmas snowfall, animated fireworks, Polaroid scrapbook galleries, a milestone timeline, and a handwritten New Year letter.**
 
 ---
 
-## ✨ Highlights & Features
+## 🌐 Live Website
 
-- **Animated Gift Box Opening**: Full-screen winter night sky with twinkling stars, hanging Christmas lights, evergreen pine corners, and an interactive wrapped gift that pops open with a burst of golden particles and confetti.
-- **Cinematic HTML5 Canvas Snowfall**: Multi-layered depth-of-field snow (small background particles, rotating crystalline mid-layer flakes, blurred bokeh foreground flakes, occasional golden glitter flakes), gentle mouse wind interaction, organic bottom snow accumulation, adaptive mobile counts, tab-visibility pausing, and `prefers-reduced-motion` support.
-- **Hero Section & Live 2027 Countdown**: Metallic golden `2027` typography, floating parallax Polaroids, hanging ornaments, subtle background fireworks, and a live frosted-glass countdown to **January 1, 2027 at 12:00 AM Philippine Time (UTC+8)**—automatically switching to a celebratory *"Happy New Year 2027!"* fireworks experience at midnight (or whenever opened after Jan 1, 2027).
-- **12-Month Polaroid Scrapbook Gallery**: Masonry layout across all twelve months (`January` through `December`) with randomized tilts, translucent masking tape, festive stickers, snow caps, hover straightening & golden glow, category filters (`All Memories`, `Family`, `Friends`, `Adventures`, `Celebrations`, `Random Moments`), `localStorage` Favorites, Random Memory Generator, and Quick Month Jump pills.
-- **Full-Screen Lightbox & Slideshow**: Uncropped aspect-ratio-preserving viewer with keyboard shortcuts (`←`, `→`, `Space`, `Esc`), mobile swipe gestures, auto-advancing slideshow progress bar, favorite toggle, and one-click photo download.
-- **2026 Memory Timeline**: Glowing golden vertical spine with animated star, heart, snowflake, and ornament markers highlighting milestones throughout the year.
-- **Special Christmas Section**: Decorated animated Christmas tree with lights, baubles, candy canes, wrapped presents, intensified snowfall while viewing, December keepsake Polaroids, and an interactive secret Christmas gift box that reveals hidden photos and notes.
-- **Handwritten New Year Letter & Grand Fireworks**: Warm cream parchment letter with wax seal, subtle typewriter reveal, and a **"Celebrate Together"** button launching full-screen fireworks and golden confetti.
-- **Floating Festive Control Dock**: Music play/pause, volume slider, snowfall toggle, fireworks button, random memory picker, slideshow launcher, fullscreen toggle, and back-to-top button—plus clickable top Christmas lights and a subtle desktop cursor sparkle trail.
+👉 **[Open "A Year to Remember — 2026" on GitHub Pages](https://gensai88.github.io/new-year-memories-2027/)**
+
+---
+
+## 🖼️ Website Preview
+
+| Winter Scrapbook Moments | Holiday Magic | New Year Glow |
+| :---: | :---: | :---: |
+| ![January Winter Memory](public/images/january/photo1.jpg) | ![December Christmas Market](public/images/december/photo1.jpg) | ![June Coastal Sunset](public/images/june/photo1.jpg) |
+| *Cozy Winter Beginnings* | *The Magic of Christmas* | *Golden 2026 Highlights* |
+
+**Interactive Experience Highlights:**
+- 🎁 **Opening Gift Reveal** — Unwrap a glowing Christmas gift box beneath hanging fairy lights and pine corners to enter the scrapbook.
+- ❄️ **Continuous Depth-of-Field Snowfall** — Multi-layer HTML5 Canvas snow with mouse wind drift and bottom snow accumulation.
+- 🎆 **Fireworks & Live 2027 Countdown** — Real-time countdown to January 1, 2027 (Philippine Time, UTC+8) with celebratory fireworks and golden confetti.
+- 📸 **12-Month Polaroid Gallery & Lightbox** — Masonry scrapbook wall with masking tape, festive stickers, category & Favorites filters, keyboard/swipe Lightbox, and Slideshow mode.
+
+---
+
+## ✨ Features
+
+- **Animated Gift Box Opening**: Full-screen night sky with twinkling stars, evergreen pine corners, interactive hanging Christmas lights, and an animated gift box that pops open with a burst of golden sparks and confetti.
+- **Realistic HTML5 Canvas Snowfall**: Background snow particles, rotating mid-layer crystalline flakes, soft blurred foreground bokeh flakes, occasional glittering flakes, pointer wind deflection, organic snowdrift accumulation along the bottom edge, mobile performance adaptation, tab-visibility pausing, and `prefers-reduced-motion` support.
+- **Cinematic Hero & Live 2027 Countdown**: Shimmering golden `2027` typography, floating parallax Polaroids, hanging ornaments, subtle ambient fireworks, and a frosted-glass countdown to **January 1, 2027 at 12:00 AM Philippine Time (UTC+8)** that transitions automatically into a *"Happy New Year 2027!"* fireworks celebration (with Replay & Preview controls).
+- **12-Month Interactive Polaroid Gallery**: Organized from January through December with personalized chapter titles, randomized tilts, decorative masking tape, Christmas stickers, snow caps, hover straightening & golden glow, category filters (`All Memories`, `Family`, `Friends`, `Adventures`, `Celebrations`, `Random Moments`), `localStorage` Favorites, Random Memory Generator, and Quick Month Jump pills.
+- **Full-Screen Lightbox & Slideshow**: Preserves original uncropped aspect ratios with Previous/Next controls, keyboard navigation (`←`, `→`, `Space`, `Esc`), mobile swipe gestures, auto-advancing slideshow progress bar, favorite bookmarking, and photo download.
+- **2026 Memory Timeline**: Glowing golden vertical spine with animated star, heart, snowflake, and ornament markers showcasing major milestones from the year.
+- **Special Christmas Section**: Decorated animated Christmas tree with twinkling lights, baubles, candy canes, wrapped presents, intensified snowfall while in view, December Polaroids, and an interactive secret Christmas gift box revealing hidden keepsake photos and messages.
+- **Handwritten New Year Letter**: Warm cream parchment letter with a `2027` wax seal, layout-stable typewriter reveal, instant reveal / replay controls, and a **"Celebrate Together"** grand fireworks trigger.
+- **Floating Festive Control Dock**: Music play/pause (supports `public/music/background.mp3` with a built-in Web Audio API Winter Music Box fallback), volume slider, snowfall toggle, fireworks button, random memory launcher, slideshow mode, fullscreen mode, back-to-top button, clickable top Christmas lights, and a subtle desktop cursor sparkle trail.
+
+---
+
+## 🛠️ Technologies Used
+
+- **React 19** — Component architecture and hooks
+- **Vite 6** — Fast dev server, production bundling, and live photo-folder watcher plugin
+- **Tailwind CSS 4** (`@tailwindcss/vite`) — Styling, responsive layout, and custom theme tokens
+- **Framer Motion 12** — Smooth entrance, scroll parallax, lightbox, and gift box animations
+- **Lucide React** — Crisp UI iconography
+- **HTML5 Canvas** — Custom snowfall, fireworks, confetti, and desktop cursor sparkle engines
+- **Web Audio API** — Built-in gentle Winter Music Box soundtrack fallback when no local MP3 is supplied
+- **GitHub Actions & GitHub Pages** — Automated CI/CD deployment pipeline
 
 ---
 
 ## 📁 Project Structure
 
 ```text
+new-year-memories-2027/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml                # Automated GitHub Pages CI/CD workflow
 ├── public/
+│   ├── favicon.svg
 │   ├── images/
-│   │   ├── january/        # Drop January photos here
-│   │   ├── february/       # Drop February photos here
-│   │   ├── march/
-│   │   ├── april/
-│   │   ├── may/
-│   │   ├── june/
-│   │   ├── july/
-│   │   ├── august/
-│   │   ├── september/
-│   │   ├── october/
-│   │   ├── november/
-│   │   └── december/       # Drop December & Christmas photos here
+│   │   ├── january/                  # Monthly photo folders (january -> december)
+│   │   ├── february/
+│   │   ├── ...
+│   │   └── december/
 │   └── music/
-│       └── background.mp3  # Optional: drop your own background soundtrack here
+│       ├── README.txt
+│       └── background.mp3            # Optional: place your custom soundtrack here
 ├── scripts/
-│   └── generate-photo-manifest.mjs  # Auto-discovers all monthly photos & music
+│   └── generate-photo-manifest.mjs   # Scans public/images/<month>/ before dev & build
 ├── src/
-│   ├── components/         # SnowCanvas, FireworksCanvas, OpeningGift, PolaroidCard, Lightbox, etc.
+│   ├── components/                   # SnowCanvas, FireworksCanvas, OpeningGift, PolaroidCard, Lightbox, etc.
 │   ├── data/
-│   │   ├── memories.js     # Centralized captions, dates, categories, timeline, and site config
-│   │   └── photoManifest.generated.js  # Auto-generated before dev & build
-│   ├── hooks/              # useAudio, useCountdown, useFavorites, usePrefersReducedMotion
-│   ├── sections/           # Hero, Countdown, PhotoGallery, Timeline, Christmas, NewYearLetter
-│   ├── styles/             # Tailwind CSS v4 theme, Polaroid paper & parchment styles
-│   └── utils/              # Helpers & image download
-├── vercel.json             # Ready-to-deploy Vercel configuration
-└── vite.config.js          # Includes live watcher for newly added photos
+│   │   ├── memories.js               # Site config, captions, dates, categories, timeline & surprises
+│   │   └── photoManifest.generated.js
+│   ├── hooks/                        # useAudio, useCountdown, useFavorites, usePrefersReducedMotion
+│   ├── sections/                     # Hero, Countdown, PhotoGallery, Timeline, Christmas, NewYearLetter
+│   ├── styles/
+│   │   └── index.css                 # Palette, fonts, Polaroid paper & parchment textures
+│   ├── utils/
+│   │   └── helpers.js                # BASE_URL resolver, seeded Polaroid decorations, downloads
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+├── package.json
+├── package-lock.json
+└── vite.config.js                    # Configured with base: '/new-year-memories-2027/'
 ```
 
 ---
 
-## 🚀 Getting Started Locally
+## 💻 Installation & Local Development
+
+### Prerequisites
+- **Node.js 20+** (recommended Node 22) and **npm**
+
+### Setup & Run Locally
 
 ```bash
-# 1. Install dependencies
+# 1. Clone the repository
+git clone https://github.com/Gensai88/new-year-memories-2027.git
+cd new-year-memories-2027
+
+# 2. Install dependencies
 npm install
 
-# 2. Start the development server (auto-indexes public/images/ first)
+# 3. Start the local development server
 npm run dev
+```
 
-# 3. Build for production
+Open the local URL shown in the terminal (e.g., `http://localhost:5173/new-year-memories-2027/`).
+
+### Production Build & Local Preview
+
+```bash
+# Build for production (auto-runs photo manifest generation first)
 npm run build
 
-# 4. Preview the production build locally
+# Preview the production bundle locally
 npm run preview
 ```
 
 ---
 
-## 📸 How to Add Your Own Photographs
+## 📸 How to Add Photographs
 
-You **never** need to edit React components to add or replace photos!
+You do **not** need to edit any React components to add or replace photos:
 
-1. Open `public/images/` and pick any month folder (`january` through `december`).
-2. Drop your photos (`.jpg`, `.jpeg`, `.png`, `.webp`, `.avif`, or `.gif`) directly into that folder—or replace the sample `photo1.jpg`, `photo2.jpg` files.
-3. Run `npm run dev` or `npm run build` (if the dev server is already running, it watches `public/images/` and automatically updates `src/data/photoManifest.generated.js`).
-4. Every newly added image automatically appears in that month's Polaroid masonry gallery!
-
-> **Tip:** Images keep their natural landscape, portrait, or square aspect ratio—no awkward cropping in either the gallery or the full-screen lightbox.
+1. Open `public/images/` and choose the month folder (`january` through `december`).
+2. Add your image files (`.jpg`, `.jpeg`, `.png`, `.webp`, `.avif`, or `.gif`)—using lowercase filenames is recommended for cross-platform compatibility.
+3. Run `npm run dev` or `npm run build` (the manifest script runs automatically and indexes every file; during `npm run dev`, adding/removing files in `public/images/` updates the manifest live).
+4. Commit and push to `main` to publish the new memories live!
 
 ---
 
-## ✍️ How to Change Captions, Dates, Categories & Highlights
+## ✍️ How to Customize Captions, Dates & Categories
 
 Open [`src/data/memories.js`](src/data/memories.js) and edit **`CUSTOM_MEMORIES`**:
 
@@ -99,72 +154,61 @@ Open [`src/data/memories.js`](src/data/memories.js) and edit **`CUSTOM_MEMORIES`
   category: 'Family', // 'Family' | 'Friends' | 'Adventures' | 'Celebrations' | 'Random Moments'
   date: 'January 1, 2026',
   caption: 'Starting the year with my favorite people under warm winter lights.',
-  featured: true,           // Optional: show as a floating Polaroid in the Hero section
-  christmasHighlight: false // Optional: feature in the Special Christmas section
+  featured: true,           // Show as a floating Polaroid in the Hero section
+  christmasHighlight: false // Feature in the Special Christmas section
 }
 ```
 
 - **Month titles & descriptions**: Edit `MONTHS_META` in `src/data/memories.js`.
-- **Timeline milestones**: Edit `TIMELINE_MILESTONES` in `src/data/memories.js`.
-- **Secret Christmas Gift Box surprises**: Edit `CHRISTMAS_SURPRISES` in `src/data/memories.js`.
-- **New Year Letter text**: Edit `LETTER_TEXT` in `src/sections/NewYearLetterSection.jsx`.
+- **Memory Timeline milestones**: Edit `TIMELINE_MILESTONES` in `src/data/memories.js`.
+- **Secret Christmas Gift surprises**: Edit `CHRISTMAS_SURPRISES` in `src/data/memories.js`.
+- **Handwritten New Year Letter**: Edit `LETTER_TEXT` in `src/sections/NewYearLetterSection.jsx`.
 
 ---
 
-## 🎵 How to Add Background Music
+## 🎵 How to Change Background Music
 
-1. Place your audio file at:
+1. Place your MP3 file at:
    ```text
    public/music/background.mp3
    ```
-2. Restart `npm run dev` or run `npm run build` so the auto-discovery script detects it.
-3. Audio **never autoplays** before user interaction—music begins smoothly when visitors click **"Open Our Memories"** (with music enabled) or toggle the speaker button in the floating control dock.
-
-> **Built-in Fallback:** If no `background.mp3` file is present yet, the website plays a gentle, built-in **Winter Music Box** melody synthesized with the Web Audio API so the music and volume controls always work right away.
+2. Run `npm run generate:manifest` (or `npm run dev` / `npm run build`) so the manifest detects the file.
+3. Audio never autoplays before user interaction—music begins when the visitor clicks **"Open Our Memories"** (with audio enabled) or toggles the speaker button in the floating dock.
+4. When no `background.mp3` file is present, the site plays a gentle built-in **Winter Music Box** chime melody synthesized with the Web Audio API.
 
 ---
 
-## 🗓️ How to Customize the Year & Countdown Target
+## ⏳ How to Update the Countdown
 
-Open [`src/data/memories.js`](src/data/memories.js) and update `SITE_CONFIG`:
+Open [`src/data/memories.js`](src/data/memories.js) and modify `SITE_CONFIG`:
 
 ```js
 export const SITE_CONFIG = {
   projectName: 'A Year to Remember — 2026',
   memoryYear: 2026,
   nextYear: 2027,
-  // Format: YYYY-MM-DDTHH:mm:ss+08:00 (Philippine Time, UTC+8)
+  // ISO 8601 date with timezone offset (+08:00 = Philippine Time)
   countdownTargetISO: '2027-01-01T00:00:00+08:00',
   timezoneLabel: 'Philippine Time (UTC+8)',
-  musicPath: '/music/background.mp3',
+  musicPath: withBaseUrl('music/background.mp3'),
   hasLocalMusic: HAS_LOCAL_MUSIC,
 };
 ```
 
-Also update the `<title>` in `index.html` and the greeting years in `src/sections/NewYearLetterSection.jsx` if adapting the site for a future year.
+---
+
+## 🚀 Deployment (GitHub Pages)
+
+This repository deploys automatically to **GitHub Pages** using [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml):
+
+1. Every push to the `main` branch automatically installs dependencies (`npm ci`), generates the photo manifest (`npm run generate:manifest`), builds the production Vite bundle (`npm run build`), and deploys `dist/` to GitHub Pages.
+2. You can also trigger a manual redeployment anytime from the repository's **Actions → Deploy to GitHub Pages → Run workflow** button.
+3. Asset URLs are automatically resolved via `import.meta.env.BASE_URL` with `base: '/new-year-memories-2027/'` in `vite.config.js`.
 
 ---
 
-## ☁️ Deploying to Vercel
+## 👤 Author
 
-This project is pre-configured for zero-effort deployment on **Vercel** (`vercel.json` included):
-
-### Option 1: Deploy via GitHub + Vercel Dashboard (Recommended)
-1. Push this repository to GitHub, GitLab, or Bitbucket.
-2. Go to [vercel.com/new](https://vercel.com/new) and import your repository.
-3. Vercel automatically detects **Vite**:
-   - **Build Command**: `npm run build` (automatically runs `prebuild` to index your photos first!)
-   - **Output Directory**: `dist`
-4. Click **Deploy** and share your live URL with family and friends!
-
-### Option 2: Deploy via Vercel CLI
-```bash
-npm i -g vercel
-vercel
-# For production:
-vercel --prod
-```
-
----
-
-Made with warmth, starlight, and nostalgia for **A Year to Remember — 2026**. 🥂✨
+**Gensai88**
+- GitHub: [@Gensai88](https://github.com/Gensai88)
+- Repository: [Gensai88/new-year-memories-2027](https://github.com/Gensai88/new-year-memories-2027)

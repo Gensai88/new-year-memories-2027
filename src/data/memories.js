@@ -1,4 +1,5 @@
 import { DISCOVERED_PHOTOS, HAS_LOCAL_MUSIC } from './photoManifest.generated.js';
+import { withBaseUrl } from '../utils/helpers.js';
 
 /**
  * ============================================================================
@@ -21,7 +22,7 @@ export const SITE_CONFIG = {
   // January 1, 2027 at 12:00 AM Philippine Time (UTC+8)
   countdownTargetISO: '2027-01-01T00:00:00+08:00',
   timezoneLabel: 'Philippine Time (UTC+8)',
-  musicPath: '/music/background.mp3',
+  musicPath: withBaseUrl('music/background.mp3'),
   hasLocalMusic: HAS_LOCAL_MUSIC,
 };
 
@@ -386,7 +387,7 @@ export const TIMELINE_MILESTONES = [
     title: 'A Toast to Brand New Beginnings',
     message:
       'We welcomed 2026 with hopeful hearts, warm hugs, and a promise to savor the little things.',
-    image: '/images/january/photo1.jpg',
+    image: withBaseUrl('images/january/photo1.jpg'),
     ornament: 'star',
     accent: '#FFD700',
   },
@@ -397,7 +398,7 @@ export const TIMELINE_MILESTONES = [
     title: 'An Evening of Love & Laughter',
     message:
       'Soft candlelight, favorite songs, and a reminder that the best gift is who sits beside you.',
-    image: '/images/february/photo1.jpg',
+    image: withBaseUrl('images/february/photo1.jpg'),
     ornament: 'heart',
     accent: '#C41E3A',
   },
@@ -408,7 +409,7 @@ export const TIMELINE_MILESTONES = [
     title: 'Our First Big Road Trip of the Year',
     message:
       'Windows down, playlists up, and scenic stops that turned into stories we still tell.',
-    image: '/images/march/photo1.jpg',
+    image: withBaseUrl('images/march/photo1.jpg'),
     ornament: 'bauble-green',
     accent: '#165B33',
   },
@@ -419,7 +420,7 @@ export const TIMELINE_MILESTONES = [
     title: 'Halfway Milestone by the Coast',
     message:
       'Watching the golden sun melt into the waves, grateful for six beautiful months behind us.',
-    image: '/images/june/photo1.jpg',
+    image: withBaseUrl('images/june/photo1.jpg'),
     ornament: 'snowflake',
     accent: '#BDE7FF',
   },
@@ -430,7 +431,7 @@ export const TIMELINE_MILESTONES = [
     title: 'Stargazing Around the Campfire',
     message:
       'Sparks drifting into the night sky while we wished upon August shooting stars.',
-    image: '/images/august/photo1.jpg',
+    image: withBaseUrl('images/august/photo1.jpg'),
     ornament: 'star',
     accent: '#FFD700',
   },
@@ -441,7 +442,7 @@ export const TIMELINE_MILESTONES = [
     title: 'Season of Beautiful Changes',
     message:
       'New chapters, golden autumn trails, and quiet pride in how much we grew this year.',
-    image: '/images/october/photo1.jpg',
+    image: withBaseUrl('images/october/photo1.jpg'),
     ornament: 'bauble-gold',
     accent: '#F59E0B',
   },
@@ -452,7 +453,7 @@ export const TIMELINE_MILESTONES = [
     title: 'Gathered in Gratitude',
     message:
       'Sharing a warm feast and naming every blessing that made 2026 unforgettable.',
-    image: '/images/november/photo1.jpg',
+    image: withBaseUrl('images/november/photo1.jpg'),
     ornament: 'bauble-red',
     accent: '#C41E3A',
   },
@@ -463,7 +464,7 @@ export const TIMELINE_MILESTONES = [
     title: 'Christmas Eve Magic Together',
     message:
       'Twinkling branches, cozy laughter, and hearts ready to welcome 2027 hand in hand.',
-    image: '/images/december/photo2.jpg',
+    image: withBaseUrl('images/december/photo2.jpg'),
     ornament: 'star',
     accent: '#FFD700',
   },
@@ -476,7 +477,7 @@ export const CHRISTMAS_SURPRISES = [
   {
     id: 'gift-1',
     title: 'A Secret Christmas Keepsake',
-    image: '/images/december/photo2.jpg',
+    image: withBaseUrl('images/december/photo2.jpg'),
     date: 'December 24, 2026',
     message:
       'May the warmth of this Christmas night stay glowing inside your heart all through 2027. Thank you for being the brightest part of my 2026.',
@@ -485,7 +486,7 @@ export const CHRISTMAS_SURPRISES = [
   {
     id: 'gift-2',
     title: 'A Wish Wrapped in Starlight',
-    image: '/images/december/photo3.jpg',
+    image: withBaseUrl('images/december/photo3.jpg'),
     date: 'December 25, 2026',
     message:
       'Here is to slow mornings, warm cocoa, gentle surprises, and another twelve months of unforgettable memories waiting just ahead.',
@@ -506,7 +507,10 @@ function prettifyFilename(filename) {
  * 2. Custom metadata overrides in CUSTOM_MEMORIES
  */
 function normalizeKey(imagePath) {
-  return imagePath.toLowerCase().replace(/\.[^.]+$/, '');
+  return imagePath
+    .toLowerCase()
+    .replace(/^\/+/, '')
+    .replace(/\.[^.]+$/, '');
 }
 
 export function buildMemories() {
@@ -529,7 +533,7 @@ export function buildMemories() {
         ...custom,
         monthKey: photo.monthKey,
         month: custom.month || photo.month,
-        image: photo.image,
+        image: withBaseUrl(photo.image),
       });
     } else {
       const monthInfo = MONTHS_META.find((m) => m.key === photo.monthKey);
@@ -537,7 +541,7 @@ export function buildMemories() {
       const catIndex = nextId % fallbackCategories.length;
       merged.push({
         id: nextId++,
-        image: photo.image,
+        image: withBaseUrl(photo.image),
         month: photo.month,
         monthKey: photo.monthKey,
         category: fallbackCategories[catIndex],
@@ -556,6 +560,7 @@ export function buildMemories() {
       const monthKey = custom.month.toLowerCase();
       merged.push({
         ...custom,
+        image: withBaseUrl(custom.image),
         monthKey,
       });
     }

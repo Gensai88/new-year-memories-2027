@@ -1,3 +1,17 @@
+export function withBaseUrl(assetPath) {
+  if (!assetPath) return '';
+  if (/^(https?:|data:|blob:)/i.test(assetPath)) {
+    return assetPath;
+  }
+  const base = import.meta.env.BASE_URL || '/';
+  const normalizedBase = base.endsWith('/') ? base : `${base}/`;
+  if (normalizedBase !== '/' && assetPath.startsWith(normalizedBase)) {
+    return assetPath;
+  }
+  const cleanPath = assetPath.replace(/^\/+/, '');
+  return `${normalizedBase}${cleanPath}`;
+}
+
 export function formatMemoryDate(month, year = 2026) {
   return `${month} ${year}`;
 }

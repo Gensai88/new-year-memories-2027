@@ -37,6 +37,7 @@ function photoManifestWatchPlugin() {
 }
 
 export default defineConfig({
+  base: '/new-year-memories-2027/',
   plugins: [react(), tailwindcss(), photoManifestWatchPlugin()],
   build: {
     outDir: 'dist',
